@@ -1,0 +1,6 @@
+{
+  "name": "Alvine Arcade",
+  "description": "Um aplicativo interativo no estilo arcade para o aprendizado de Contabilidade Comercial, Economia, Matemática Financeira e Gestão de Custos, guiado pela coruja mascote Alvine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
